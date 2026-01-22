@@ -1,1 +1,300 @@
-Hi
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tamanna Kothari | Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #fafafa;
+      --text: #1f1f1f;
+      --muted: #6b6b6b;
+      --accent: #8b5cf6;
+      --card: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    h2 {
+      font-size: 2.4rem;
+      margin-bottom: 30px;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(120deg, #ede9fe, #fafafa);
+    }
+
+    .hero-content {
+      max-width: 700px;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-bottom: 30px;
+    }
+
+    .hero-links a {
+      margin-right: 20px;
+      font-weight: 500;
+    }
+
+    /* CARDS */
+    .card {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 30px;
+      margin-bottom: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    .card span {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    /* GRID */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    /* TAGS */
+    .tags span {
+      display: inline-block;
+      background: #ede9fe;
+      color: var(--accent);
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      margin: 5px 5px 0 0;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Tamanna Kothari</h1>
+      <p>
+        Senior at Babson College · Tech Entrepreneurship & Operations Management ·
+        Artist · Dancer · Founder · Women’s Leadership Advocate
+      </p>
+      <div class="hero-links">
+        <a href="https://www.linkedin.com/in/tamanna-kothari/" target="_blank">LinkedIn</a>
+        <a href="#portfolio">Art Portfolio</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section>
+    <h2>Education</h2>
+    <div class="card">
+      <h3>Babson College</h3>
+      <span>BS in Business Management & Administration · May 2026</span>
+      <p>
+        Concentrations in <strong>Tech Entrepreneurship</strong> and
+        <strong>Operations Management</strong>
+      </p>
+      <ul>
+        <li>Cumulative GPA: 3.83 / 4.0 · Dean’s List (All Semesters)</li>
+        <li>Platinum Pin Holder</li>
+        <li>Outstanding Performance in Managerial Accounting</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- BABSON POSITIONS & LEADERSHIP -->
+  <section>
+    <h2>Leadership & Babson Roles</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>Frank & Eileen Center for Women’s Entrepreneurial Leadership</h3>
+        <span>Women’s Leadership Scholar · Co-President</span>
+        <ul>
+          <li>Led workshops and speaker events on women’s leadership</li>
+          <li>Co-developed strategic programming and initiatives</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Senior-Led Seminar</h3>
+        <span>Instructor · Making the Most of Your Visual Artwork</span>
+        <ul>
+          <li>Selected as one of four seniors to teach a course</li>
+          <li>Designed curriculum on visual storytelling and creative clarity</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>The Writing Center</h3>
+        <span>Peer Writing Consultant</span>
+        <ul>
+          <li>One-on-one consultations for academic and professional writing</li>
+          <li>Focused feedback on structure, clarity, and flow</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>AMAN – South Asian Student Association</h3>
+        <span>Co-President</span>
+        <ul>
+          <li>Led large-scale cultural and community events</li>
+          <li>Oversaw budgeting, strategy, and executive operations</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- WORK EXPERIENCE -->
+  <section>
+    <h2>Work Experience & Internships</h2>
+
+    <div class="card">
+      <h3>Mandalas by Tamanna Kothari</h3>
+      <span>Founder · 2019 – Present</span>
+      <ul>
+        <li>Created and sold handmade mandala art on personalized products</li>
+        <li>Promoted via social media, exhibitions, and collaborations</li>
+        <li>Donated profits toward women’s empowerment initiatives</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Edrio (Clothing Brand)</h3>
+      <span>Summer Intern</span>
+      <ul>
+        <li>Worked on digital presence and social media strategy</li>
+        <li>Supported pricing research and campaign planning</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ART PORTFOLIO -->
+  <section id="portfolio">
+    <h2>Art Portfolio</h2>
+    <div class="card">
+      <p>
+        Mandala artwork across large-scale canvases, personalized products,
+        and commissioned pieces. Recipient of the BabsonARTS Student Grant.
+      </p>
+      <p style="margin-top: 10px; color: var(--muted);">
+        (You can later add a gallery grid here with images.)
+      </p>
+    </div>
+  </section>
+
+  <!-- DANCE & PERFORMING ARTS -->
+  <section>
+    <h2>Dance & Performing Arts</h2>
+    <div class="card">
+      <ul>
+        <li>Trained in Salsa, Kathak, and Belly Dance</li>
+        <li>Performed internationally: Singapore, Greece, Bangkok, Bengaluru</li>
+        <li>National & international championship winner</li>
+        <li>Choreographer and member of Babson Dance Ensemble</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- VOLUNTEER & SOCIAL IMPACT -->
+  <section>
+    <h2>Volunteer & Social Impact</h2>
+    <div class="card">
+      <ul>
+        <li>Natalie Taylor Scholar – Social Impact Leadership Program</li>
+        <li>Focused on menstrual hygiene education in rural India</li>
+        <li>Aligned with UN SDGs: Quality Education & Gender Equality</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SKILLS & INTERESTS -->
+  <section>
+    <h2>Skills & Interests</h2>
+    <div class="card tags">
+      <span>Excel</span><span>Python</span><span>R Studio</span><span>GitHub</span>
+      <span>Social Media Marketing</span><span>Mandala Art</span><span>Writing</span>
+      <span>Public Speaking</span><span>Leadership</span><span>Cultural Awareness</span>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <p>
+      © 2026 Tamanna Kothari ·
+      <a href="https://www.linkedin.com/in/tamanna-kothari/" target="_blank">LinkedIn</a>
+    </p>
+  </footer>
+
+</body>
+</html>
+
+
+
+
